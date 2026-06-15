@@ -89,16 +89,14 @@ export default function Footer() {
               </p>
 
               <p>
-                📞 +91 XXXXXXXXXX
+                📞 +91 9246101919 , 9391031919
               </p>
 
               <p>
                 💬 WhatsApp Available
               </p>
 
-              <p>
-                ✉️ info@rahulmotors.com
-              </p>
+             
 
             </div>
           </div>
